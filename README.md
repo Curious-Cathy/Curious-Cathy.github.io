@@ -46,7 +46,7 @@ Portfolio/
 - Technical Skills
 - Certifications
 - Internship Experience
-- Projects (CLARIO, CampusEase)
+- Projects (CLARIO, CampusEase, VisGrad-YOLO, Small Object Detection, Mini Inventory Manager)
 - Positions of Responsibility
 - Volunteering Experience
 - Hobbies & Interests

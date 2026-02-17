@@ -76,4 +76,4 @@ This project is open source and available for personal use.
 
 ---
 
-**Designed and Developed by Neha A R** ✨
+**Designed and Developed by Neha A R** 
